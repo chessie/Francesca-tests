@@ -1,5 +1,5 @@
 /*
-  CONTRIBLY - AUTO-ADVANCING CONTRIBUTION CAROUSEL (for a whole assignment/call-out)
+   CONTRIBLY - AUTO-ADVANCING CONTRIBUTION CAROUSEL (for a whole assignment/call-out)
   ===================================================================================
   HOW TO EMBED THIS ON A PAGE (once this file is hosted somewhere public):
 
